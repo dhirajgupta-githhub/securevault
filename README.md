@@ -33,7 +33,7 @@ The database file itself is not encrypted, so anyone with access to the computer
 You need JDK 11 or newer.
 
 ```
-git clone https://github.com/dhirajguptatech/securevault.git
+git clone https://github.com/dhirajgupta-githhub/securevault.git
 cd securevault
 .\run.bat
 ```
